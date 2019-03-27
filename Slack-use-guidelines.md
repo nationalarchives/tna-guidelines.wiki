@@ -1,4 +1,4 @@
-_Also available as a [Word document in Objective](http://narnia-apps/objref.asp?id=A4848763).
+_Also available as a [Word document in Objective](http://narnia-apps/objref.asp?id=A4848763)_.
 
 Slack is a web-based collaboration and discussion tool which Digital Services will be using for informal communication, brainstorming and collaboration.
 
