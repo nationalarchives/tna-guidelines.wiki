@@ -2,4 +2,5 @@
 
 Document guidelines for use of tools and services
 
-* [[Slack]]
+* [[Slack use guidelines]]
+* [[Github use guidelines]]
