@@ -25,3 +25,11 @@ The National Archives has an old-style paid plan with Github that gives us a lim
     - infrastructure details that might give malicious folk a head start
     - any private information
 
+### Using Projects and Issues
+Where possible Issues should be created in the repository that they specifically relate to regardless of the theme or team who are creating the issue - so e.g. an issue created by Findability but concerning a feature in Discovery should be added to the Discovery repository.
+
+Otherwise issues can be created in theme team, or operations repositories.
+
+Issues can be added to project boards in the same reporitory or project boards at organisation level.
+
+If an issue needs to be tracked in a sibling repository project (e.g. to track a Discovery issue in a Findability project) you will need to create a link card - this can be done by pasting the link to the issue into a project note. This will display all the pertinent information in the project board and link to the issue in the sibling repositlory.
